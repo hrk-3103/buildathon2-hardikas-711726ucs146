@@ -48,6 +48,6 @@ while running:
     pygame.draw.ellipse(screen, (255, 200, 0), ball)
     screen.blit(font.render(f"Score: {score}   Missed: {missed}", True, (255, 255, 255)), (10, 10))
     pygame.display.flip()
-    clock.tick(60)
+    clock.tick(40)
 
 pygame.quit()
